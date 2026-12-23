@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">GözDostum</string>
+    <string name="tab_camera">Akıllı Kamera</string>
+    <string name="tab_mobility">Yol ve Eşya</string>
+    <string name="tab_homecare">Ev ve İlaç</string>
+    <string name="tab_sos">Destek ve Acil</string>
+    <string name="settings_label">Ayarlar</string>
+    <string name="voice_command_label">Sesli Komut Ver</string>
+    <string name="repeat_speech_label">Son açıklamayı tekrar oku</string>
+</resources>
